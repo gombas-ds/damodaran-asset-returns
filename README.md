@@ -76,6 +76,16 @@ These validation procedures are designed to mitigate computational and methodolo
 
 They do not constitute an independent audit of the underlying historical dataset.
 
+## Full Project Documentation
+
+The complete project documentation, including all Python code, methodological explanations, calculation procedures and validation steps, is available in two formats:
+
+- [PDF Documentation](documentation/damodaran_asset_returns_final.pdf)
+- [Markdown Documentation](documentation/damodaran_asset_returns_final.md)
+
+The documentation provides a step-by-step guide to reproducing the entire analysis in Google Colab.
+
+
 ## Technology Stack
 
 - Python
