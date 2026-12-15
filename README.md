@@ -14,6 +14,14 @@ The project focuses on inflation-adjusted wealth accumulation, the long-term con
 - What has been the long-term contribution of reinvested dividends?
 - How can methodological and computational risks be mitigated through programmatic data validation?
 
+## Historical Performance Visualization
+
+![Stocks vs. Real Estate – 98 Years of Inflation-Adjusted Growth](output/stocks_vs_real_estate_real_returns.png)
+
+*Source: Aswath Damodaran, Historical Returns dataset (1928–2025). The S&P 500 real price-only series is derived from the original index levels and inflation data.*
+
+
+
 ## Key Findings
 
 | Asset / Return Type | Initial Value | Final Real Value | Real CAGR |
