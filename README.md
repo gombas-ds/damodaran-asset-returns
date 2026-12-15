@@ -1,2 +1,124 @@
-# damodaran-asset-returns
-Python-based analysis of inflation-adjusted US stock and residential real estate returns (1928–2025), using Aswath Damodaran's historical dataset.
+
+# Stocks vs. Real Estate: 98 Years of Inflation-Adjusted Growth
+
+## Project Overview
+
+A Python-based empirical analysis of the long-term performance of US large-cap stocks and US residential real estate between 1928 and 2025, based on Professor Aswath Damodaran's historical returns dataset.
+
+The project focuses on inflation-adjusted wealth accumulation, the long-term contribution of reinvested dividends, and the importance of methodological consistency when comparing asset classes.
+
+## Key Research Questions
+
+- How has the purchasing power of USD 100 invested at the beginning of 1928 evolved over 98 years?
+- How does inflation-adjusted stock price appreciation compare with residential real estate price appreciation?
+- What has been the long-term contribution of reinvested dividends?
+- How can methodological and computational risks be mitigated through programmatic data validation?
+
+## Key Findings
+
+| Asset / Return Type | Initial Value | Final Real Value | Real CAGR |
+|---|---:|---:|---:|
+| S&P 500 – Total Return | $100 | $61,733.44 | 6.78% |
+| S&P 500 – Price Return | $100 | Approx. $2,068 | 3.14% |
+| US Residential Real Estate – Price Appreciation | $100 | $300.18 | 1.13% |
+
+Period: 1928–2025 (98 years).
+
+All values are inflation-adjusted and expressed in beginning-of-1928 US dollars.
+
+The price-only stock and residential real estate series provide a more consistent comparison of historical asset price appreciation, as both exclude income distributions.
+
+## Data Source
+
+Aswath Damodaran – Historical Returns on Stocks, Bonds and Bills.
+
+Dataset version: January 1, 2026.
+
+[Original Dataset](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html)
+
+All underlying financial and inflation data originate from Damodaran's historical returns workbook.
+
+No additional external datasets or estimated rental yields are introduced.
+
+## Methodology
+
+The analysis distinguishes between three historical data series:
+
+1. S&P 500 Real Total Return, including reinvested dividends.
+2. S&P 500 Real Price Return, excluding dividends.
+3. US Residential Real Estate Real Price Appreciation, excluding rental income.
+
+The first and third series are extracted directly from Damodaran's workbook.
+
+The second series is derived from Damodaran's original year-end stock index levels and annual inflation rates, applying his inflation-adjustment methodology.
+
+Long-term annualized performance is measured using the Compound Annual Growth Rate (CAGR), which is mathematically equivalent to Damodaran's Geometric Average Return over the same observation period.
+
+## Data Validation
+
+The notebook incorporates programmatic validation procedures covering:
+
+- Historical data completeness and chronological consistency.
+- Detection of missing and invalid numerical values.
+- Verification of cumulative investment values.
+- Alternative mathematical verification of the derived stock price-only series.
+- Comparison of Python-calculated CAGRs against Damodaran's original Geometric Average Return figures.
+
+These validation procedures are designed to mitigate computational and methodological risk.
+
+They do not constitute an independent audit of the underlying historical dataset.
+
+## Technology Stack
+
+- Python
+- Google Colab
+- Pandas
+- NumPy
+- OpenPyXL
+- Plotly
+- Matplotlib
+
+All charts are generated programmatically from numerical data rather than through generative AI image-generation techniques.
+
+## Reproduce the Analysis
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gombas-ds/damodaran-asset-returns/blob/main/damodaran_asset_returns.ipynb)
+
+1. Download the January 2026 version of Damodaran's historical returns workbook.
+2. Save or convert the workbook to `.xlsx` format if necessary.
+3. Open the notebook in Google Colab.
+4. Upload the Excel workbook when prompted.
+5. Execute the notebook cells sequentially.
+6. Review the validation results and generated visualizations.
+7. Export and download the analytical outputs.
+
+The notebook does not require access to your personal Google Drive files.
+
+## Methodological Limitations
+
+- Residential real estate returns exclude rental income.
+- The stock price-only series excludes dividends.
+- Total stock returns include reinvested dividends.
+- Investor-specific taxes, transaction costs, management fees, property maintenance costs and leverage are excluded.
+- The S&P 500 was introduced in 1957. Earlier observations are based on historical US large-cap stock indices compiled by Damodaran.
+- Aggregate residential real estate price appreciation does not represent the performance of individual properties.
+- Inflation-adjusted returns are not equivalent to net, after-tax investment returns.
+
+Historical performance is not a guarantee of future returns.
+
+## Author
+
+László Gombás
+
+Research interests:
+
+- Fundamental Equity Analysis
+- Data Science
+- Data-Driven Decision-Making
+- Investment Strategy
+- Methodological Risk Mitigation
+- AI-Assisted Financial Analysis
+
+## Disclaimer
+
+This project is intended for educational, analytical and research purposes only. It does not constitute investment advice or a recommendation to buy or sell any financial asset.
