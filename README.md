@@ -76,6 +76,71 @@ These validation procedures are designed to mitigate computational and methodolo
 
 They do not constitute an independent audit of the underlying historical dataset.
 
+### External Cross-Validation
+
+To further mitigate methodological and computational risk,
+the derived S&P 500 inflation-adjusted price-only return
+was cross-checked against external data sources.
+
+#### Published External Results
+
+History of Market reports an annualized real price-only
+return of 3.14% for the S&P 500 over the same
+98-year period (1928–2025).
+
+[History of Market – Inflation-Adjusted S&P 500](https://historyofmarket.com/sp500/inflation-adjusted/)
+
+#### Additional Cross-Check Using External Data
+
+An alternative calculation was performed using historical
+stock index levels and official US Consumer Price Index
+(CPI-U) data.
+
+| Input | Value | Source |
+|---|---:|---|
+| S&P 500 index, year-end 1927 | 17.66 | StatMuse |
+| S&P 500 index, year-end 2025 | 6,845.50 | FRED |
+| US CPI-U, December 1927 | 17.300 | FRED |
+| US CPI-U, December 2025 | 324.054 | BLS |
+
+The cumulative inflation-adjusted price-only investment
+value was calculated as:
+
+Real Final Value = 100 × (6845.50 / 17.66) × (17.300 / 324.054)
+
+#### Validation Results
+
+| Calculation | Final Real Value | Real CAGR |
+|---|---:|---:|
+| Original Damodaran-based calculation | $2,068.23 | 3.13937% |
+| History of Market | — | 3.14% |
+| External index and CPI cross-check | $2,069.39 | 3.13996% |
+
+The difference between the two calculated cumulative
+real investment values is approximately 0.056%.
+
+All three approaches produce the same annualized
+real price-only return when rounded to two decimal
+places: 3.14%.
+
+These results demonstrate numerical consistency across
+data sources. However, the underlying historical data
+may partially overlap, and this endpoint cross-check
+does not constitute an independent audit of the entire
+historical time series.
+
+#### External Data Sources
+
+- [History of Market – Inflation-Adjusted S&P 500](https://historyofmarket.com/sp500/inflation-adjusted/)
+- [StatMuse – Historical S&P 500 Index Data](https://www.statmuse.com/money/ask/sandp-500-chart-1926-to-1927)
+- [FRED – S&P 500 Index](https://fred.stlouisfed.org/data/SP500)
+- [FRED – Consumer Price Index for All Urban Consumers](https://fred.stlouisfed.org/data/CPIAUCNS)
+- [US Bureau of Labor Statistics – Historical CPI Data](https://www.bls.gov/regions/mid-atlantic/data/consumerpriceindexhistorical_us_table.htm)
+
+The external cross-check supplements the original
+programmatic validation procedures documented in the notebook.
+
+
 ## Full Project Documentation
 
 The complete project documentation, including all Python code, methodological explanations, calculation procedures and validation steps, is available in two formats:
